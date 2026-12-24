@@ -1,0 +1,737 @@
+{
+  "model_type": "Feedforward Neural Network (TF-IDF)",
+  "selected_config": {
+    "name": "Exp 1: Baseline Unigram NN",
+    "max_features": 15000,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "hidden_units": [
+      128
+    ],
+    "activation": "relu",
+    "dropout_rate": 0.3,
+    "l2_reg": 1e-05,
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "use_class_weights": false,
+    "epochs_ran": 8,
+    "training_time_sec": 29.99,
+    "val_accuracy": 0.4064,
+    "val_macro_f1": 0.3534,
+    "val_weighted_f1": 0.3853
+  },
+  "experiments": [
+    {
+      "name": "Exp 1: Baseline Unigram NN",
+      "max_features": 15000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "hidden_units": [
+        128
+      ],
+      "activation": "relu",
+      "dropout_rate": 0.3,
+      "l2_reg": 1e-05,
+      "learning_rate": 0.001,
+      "batch_size": 256,
+      "use_class_weights": false,
+      "epochs_ran": 8,
+      "training_time_sec": 29.99,
+      "val_accuracy": 0.4064,
+      "val_macro_f1": 0.3534,
+      "val_weighted_f1": 0.3853
+    },
+    {
+      "name": "Exp 2: Bigram 2-Layer ReLU NN (Balanced)",
+      "max_features": 25000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "hidden_units": [
+        256,
+        128
+      ],
+      "activation": "relu",
+      "dropout_rate": 0.4,
+      "l2_reg": 2e-05,
+      "learning_rate": 0.001,
+      "batch_size": 256,
+      "use_class_weights": true,
+      "epochs_ran": 5,
+      "training_time_sec": 63.96,
+      "val_accuracy": 0.375,
+      "val_macro_f1": 0.318,
+      "val_weighted_f1": 0.3446
+    },
+    {
+      "name": "Exp 3: Bigram 2-Layer ELU NN (30k Vocab)",
+      "max_features": 30000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "hidden_units": [
+        384,
+        192
+      ],
+      "activation": "elu",
+      "dropout_rate": 0.45,
+      "l2_reg": 2e-05,
+      "learning_rate": 0.0007,
+      "batch_size": 128,
+      "use_class_weights": true,
+      "epochs_ran": 4,
+      "training_time_sec": 139.17,
+      "val_accuracy": 0.3591,
+      "val_macro_f1": 0.2859,
+      "val_weighted_f1": 0.3098
+    }
+  ],
+  "history": {
+    "accuracy": [
+      0.18064771592617035,
+      0.3624012768268585,
+      0.47164297103881836,
+      0.5461887717247009,
+      0.6134478449821472,
+      0.6635663509368896,
+      0.722847580909729,
+      0.7504937052726746
+    ],
+    "loss": [
+      2.5988762378692627,
+      2.005727529525757,
+      1.7058250904083252,
+      1.4936186075210571,
+      1.3258116245269775,
+      1.191093921661377,
+      1.0580240488052368,
+      0.9921427369117737
+    ],
+    "val_accuracy": [
+      0.275703102350235,
+      0.3650530278682709,
+      0.3886583745479584,
+      0.40027663111686707,
+      0.406362384557724,
+      0.40617796778678894,
+      0.4053480923175812,
+      0.4045182168483734
+    ],
+    "val_loss": [
+      2.24933123588562,
+      1.9504671096801758,
+      1.8306922912597656,
+      1.779466152191162,
+      1.764047384262085,
+      1.7762422561645508,
+      1.7883970737457275,
+      1.7946603298187256
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0005000000237487257,
+      0.0002500000118743628
+    ]
+  },
+  "val_summary": {
+    "accuracy": 0.4064,
+    "macro_f1": 0.3534,
+    "weighted_f1": 0.3853
+  },
+  "test_metrics": {
+    "num_samples": 10863,
+    "accuracy": 0.4001,
+    "macro_precision": 0.3554,
+    "macro_recall": 0.3618,
+    "macro_f1": 0.3468,
+    "weighted_precision": 0.375,
+    "weighted_recall": 0.4001,
+    "weighted_f1": 0.3795,
+    "training_time_sec": 29.99,
+    "inference_time_sec": 1.5807,
+    "inference_ms_per_sample": 0.1455,
+    "per_class": {
+      "claude-fable-5": {
+        "precision": 0.2626,
+        "recall": 0.2308,
+        "f1_score": 0.2456,
+        "support": 702
+      },
+      "claude-opus-4-6": {
+        "precision": 0.443,
+        "recall": 0.5367,
+        "f1_score": 0.4854,
+        "support": 695
+      },
+      "claude-opus-4-8": {
+        "precision": 0.3365,
+        "recall": 0.3815,
+        "f1_score": 0.3576,
+        "support": 734
+      },
+      "claude-opus-5": {
+        "precision": 0.4817,
+        "recall": 0.6796,
+        "f1_score": 0.5638,
+        "support": 618
+      },
+      "claude-sonnet-5": {
+        "precision": 0.441,
+        "recall": 0.5166,
+        "f1_score": 0.4759,
+        "support": 782
+      },
+      "gemini-3.1-pro-preview": {
+        "precision": 0.586,
+        "recall": 0.5982,
+        "f1_score": 0.592,
+        "support": 433
+      },
+      "gemini-3.6-flash": {
+        "precision": 0.5399,
+        "recall": 0.5077,
+        "f1_score": 0.5233,
+        "support": 587
+      },
+      "gemini-3.7-flash": {
+        "precision": 0.3409,
+        "recall": 0.0575,
+        "f1_score": 0.0984,
+        "support": 261
+      },
+      "gemini-3.8-flash": {
+        "precision": 0.5129,
+        "recall": 0.6653,
+        "f1_score": 0.5792,
+        "support": 717
+      },
+      "glm-5.3": {
+        "precision": 0.1591,
+        "recall": 0.0165,
+        "f1_score": 0.0299,
+        "support": 424
+      },
+      "glm-5.3-flash": {
+        "precision": 0.2268,
+        "recall": 0.1926,
+        "f1_score": 0.2083,
+        "support": 623
+      },
+      "gpt-5.5": {
+        "precision": 0.3838,
+        "recall": 0.3512,
+        "f1_score": 0.3668,
+        "support": 541
+      },
+      "gpt-5.6-luna": {
+        "precision": 0.3545,
+        "recall": 0.4443,
+        "f1_score": 0.3944,
+        "support": 880
+      },
+      "gpt-5.6-sol": {
+        "precision": 0.2898,
+        "recall": 0.2466,
+        "f1_score": 0.2665,
+        "support": 746
+      },
+      "gpt-5.6-terra": {
+        "precision": 0.3145,
+        "recall": 0.3219,
+        "f1_score": 0.3182,
+        "support": 814
+      },
+      "gpt-6-astra": {
+        "precision": 0.5298,
+        "recall": 0.6188,
+        "f1_score": 0.5709,
+        "support": 703
+      },
+      "kimi-k3": {
+        "precision": 0.1938,
+        "recall": 0.1462,
+        "f1_score": 0.1667,
+        "support": 472
+      },
+      "qwen3.8-max": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "support": 131
+      }
+    },
+    "confusion_matrix": [
+      [
+        162,
+        86,
+        95,
+        68,
+        87,
+        2,
+        1,
+        0,
+        3,
+        7,
+        93,
+        11,
+        18,
+        13,
+        14,
+        6,
+        36,
+        0
+      ],
+      [
+        54,
+        373,
+        72,
+        30,
+        61,
+        4,
+        6,
+        0,
+        7,
+        2,
+        29,
+        2,
+        11,
+        5,
+        5,
+        14,
+        20,
+        0
+      ],
+      [
+        62,
+        101,
+        280,
+        40,
+        107,
+        3,
+        5,
+        0,
+        17,
+        4,
+        49,
+        7,
+        10,
+        8,
+        8,
+        17,
+        16,
+        0
+      ],
+      [
+        23,
+        14,
+        45,
+        420,
+        33,
+        0,
+        0,
+        0,
+        3,
+        3,
+        33,
+        11,
+        1,
+        6,
+        14,
+        4,
+        8,
+        0
+      ],
+      [
+        52,
+        78,
+        68,
+        42,
+        404,
+        2,
+        4,
+        0,
+        8,
+        2,
+        56,
+        2,
+        12,
+        6,
+        8,
+        15,
+        23,
+        0
+      ],
+      [
+        2,
+        9,
+        8,
+        0,
+        2,
+        259,
+        69,
+        8,
+        67,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        7,
+        16,
+        1,
+        6,
+        68,
+        298,
+        4,
+        172,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        5,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        0,
+        2,
+        40,
+        45,
+        15,
+        145,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        15,
+        17,
+        0,
+        7,
+        52,
+        105,
+        17,
+        477,
+        1,
+        2,
+        2,
+        4,
+        5,
+        0,
+        9,
+        1,
+        0
+      ],
+      [
+        61,
+        39,
+        52,
+        83,
+        53,
+        2,
+        2,
+        0,
+        1,
+        7,
+        62,
+        6,
+        10,
+        7,
+        6,
+        6,
+        27,
+        0
+      ],
+      [
+        90,
+        53,
+        78,
+        88,
+        70,
+        0,
+        3,
+        0,
+        3,
+        9,
+        120,
+        8,
+        10,
+        13,
+        12,
+        13,
+        53,
+        0
+      ],
+      [
+        11,
+        4,
+        6,
+        12,
+        9,
+        0,
+        3,
+        0,
+        3,
+        1,
+        11,
+        190,
+        73,
+        43,
+        103,
+        32,
+        40,
+        0
+      ],
+      [
+        11,
+        6,
+        15,
+        12,
+        5,
+        2,
+        3,
+        0,
+        2,
+        0,
+        7,
+        38,
+        391,
+        123,
+        148,
+        104,
+        13,
+        0
+      ],
+      [
+        13,
+        2,
+        13,
+        12,
+        8,
+        2,
+        2,
+        0,
+        5,
+        1,
+        8,
+        38,
+        216,
+        184,
+        152,
+        75,
+        15,
+        0
+      ],
+      [
+        10,
+        6,
+        6,
+        15,
+        9,
+        0,
+        1,
+        0,
+        4,
+        1,
+        7,
+        79,
+        215,
+        117,
+        262,
+        63,
+        19,
+        0
+      ],
+      [
+        3,
+        9,
+        13,
+        9,
+        4,
+        0,
+        1,
+        0,
+        3,
+        2,
+        2,
+        19,
+        86,
+        62,
+        48,
+        435,
+        7,
+        0
+      ],
+      [
+        51,
+        36,
+        39,
+        36,
+        39,
+        4,
+        3,
+        0,
+        8,
+        4,
+        46,
+        52,
+        21,
+        24,
+        31,
+        9,
+        69,
+        0
+      ],
+      [
+        5,
+        2,
+        6,
+        4,
+        10,
+        2,
+        1,
+        0,
+        2,
+        0,
+        1,
+        28,
+        20,
+        15,
+        22,
+        6,
+        7,
+        0
+      ]
+    ],
+    "class_names": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "top_confused_pairs": [
+      {
+        "true_model": "gpt-5.6-sol",
+        "predicted_model": "gpt-5.6-luna",
+        "count": 216,
+        "pct_of_true_class": 28.95
+      },
+      {
+        "true_model": "gpt-5.6-terra",
+        "predicted_model": "gpt-5.6-luna",
+        "count": 215,
+        "pct_of_true_class": 26.41
+      },
+      {
+        "true_model": "gemini-3.6-flash",
+        "predicted_model": "gemini-3.8-flash",
+        "count": 172,
+        "pct_of_true_class": 29.3
+      },
+      {
+        "true_model": "gpt-5.6-sol",
+        "predicted_model": "gpt-5.6-terra",
+        "count": 152,
+        "pct_of_true_class": 20.38
+      },
+      {
+        "true_model": "gpt-5.6-luna",
+        "predicted_model": "gpt-5.6-terra",
+        "count": 148,
+        "pct_of_true_class": 16.82
+      },
+      {
+        "true_model": "gemini-3.7-flash",
+        "predicted_model": "gemini-3.8-flash",
+        "count": 145,
+        "pct_of_true_class": 55.56
+      },
+      {
+        "true_model": "gpt-5.6-luna",
+        "predicted_model": "gpt-5.6-sol",
+        "count": 123,
+        "pct_of_true_class": 13.98
+      },
+      {
+        "true_model": "gpt-5.6-terra",
+        "predicted_model": "gpt-5.6-sol",
+        "count": 117,
+        "pct_of_true_class": 14.37
+      },
+      {
+        "true_model": "claude-opus-4-8",
+        "predicted_model": "claude-sonnet-5",
+        "count": 107,
+        "pct_of_true_class": 14.58
+      },
+      {
+        "true_model": "gemini-3.8-flash",
+        "predicted_model": "gemini-3.6-flash",
+        "count": 105,
+        "pct_of_true_class": 14.64
+      },
+      {
+        "true_model": "gpt-5.6-luna",
+        "predicted_model": "gpt-6-astra",
+        "count": 104,
+        "pct_of_true_class": 11.82
+      },
+      {
+        "true_model": "gpt-5.5",
+        "predicted_model": "gpt-5.6-terra",
+        "count": 103,
+        "pct_of_true_class": 19.04
+      }
+    ]
+  },
+  "verified_unseen_prompt_test_summary": {
+    "num_samples": 7712,
+    "accuracy": 0.3919,
+    "macro_f1": 0.3276,
+    "weighted_f1": 0.3706
+  }
+}

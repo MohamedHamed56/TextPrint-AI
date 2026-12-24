@@ -1,0 +1,66 @@
+{
+  "selected_experiment": {
+    "name": "Exp 1: Baseline Unigram NN",
+    "max_features": 15000,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "hidden_units": [
+      128
+    ],
+    "activation": "relu",
+    "dropout_rate": 0.3,
+    "l2_reg": 1e-05,
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "use_class_weights": false,
+    "epochs_ran": 8,
+    "training_time_sec": 29.99,
+    "val_accuracy": 0.4064,
+    "val_macro_f1": 0.3534,
+    "val_weighted_f1": 0.3853
+  },
+  "class_names": [
+    "claude-fable-5",
+    "claude-opus-4-6",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "gemini-3.1-pro-preview",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "kimi-k3",
+    "qwen3.8-max"
+  ],
+  "class_weight_map": {
+    "0": 0.927123486995697,
+    "1": 0.9316892623901367,
+    "2": 0.9057886004447937,
+    "3": 0.9876725077629089,
+    "4": 0.878540575504303,
+    "5": 1.1813139915466309,
+    "6": 1.0147761106491089,
+    "7": 1.5204260349273682,
+    "8": 0.917777419090271,
+    "9": 1.1926072835922241,
+    "10": 0.9842655658721924,
+    "11": 1.0570188760757446,
+    "12": 0.8289659023284912,
+    "13": 0.8997734785079956,
+    "14": 0.860210120677948,
+    "15": 0.925569474697113,
+    "16": 1.1313494443893433,
+    "17": 2.14756178855896
+  },
+  "vocab_size_actual": 15000,
+  "random_seed": 42
+}

@@ -1,0 +1,332 @@
+{
+  "test_samples": 10863,
+  "nn_vs_lstm_head_to_head": {
+    "Feedforward_NN": {
+      "accuracy": 0.4001,
+      "macro_precision": 0.3554,
+      "macro_recall": 0.3618,
+      "macro_f1": 0.3468,
+      "weighted_f1": 0.3795,
+      "training_time_sec": 29.99,
+      "inference_ms_per_sample": 0.1455,
+      "verified_unseen_prompt_accuracy": 0.3919,
+      "verified_unseen_prompt_macro_f1": 0.3276,
+      "lab_level_accuracy": 0.7605,
+      "total_model_errors": 6517,
+      "intra_lab_sibling_errors": 3915,
+      "intra_lab_error_share_pct": 60.07,
+      "cross_lab_errors": 2602,
+      "cross_lab_error_share_pct": 39.93
+    },
+    "Sequence_LSTM": {
+      "accuracy": 0.2617,
+      "macro_precision": 0.2331,
+      "macro_recall": 0.2498,
+      "macro_f1": 0.2211,
+      "weighted_f1": 0.2369,
+      "training_time_sec": 361.42,
+      "inference_ms_per_sample": 0.5669,
+      "verified_unseen_prompt_accuracy": 0.2569,
+      "verified_unseen_prompt_macro_f1": 0.2111,
+      "lab_level_accuracy": 0.7107,
+      "total_model_errors": 8020,
+      "intra_lab_sibling_errors": 4877,
+      "intra_lab_error_share_pct": 60.81,
+      "cross_lab_errors": 3143,
+      "cross_lab_error_share_pct": 39.19
+    }
+  },
+  "model_agreement": {
+    "prediction_agreement_rate": 0.3007,
+    "both_models_correct_rate": 0.1602,
+    "at_least_one_model_correct_rate": 0.5016
+  },
+  "overfitting_analysis": {
+    "nn": {
+      "best_epoch": 5,
+      "total_epochs_ran": 8,
+      "train_acc_at_best_val_loss": 0.6134,
+      "val_acc_at_best_val_loss": 0.4064,
+      "acc_generalization_gap": 0.2071,
+      "train_loss_at_best": 1.3258,
+      "val_loss_at_best": 1.764
+    },
+    "lstm": {
+      "best_epoch": 3,
+      "total_epochs_ran": 5,
+      "train_acc_at_best_val_loss": 0.2888,
+      "val_acc_at_best_val_loss": 0.2668,
+      "acc_generalization_gap": 0.022,
+      "train_loss_at_best": 1.7917,
+      "val_loss_at_best": 2.0196
+    }
+  },
+  "nn_top_confused_pairs": [
+    {
+      "true_model": "gpt-5.6-sol",
+      "predicted_model": "gpt-5.6-luna",
+      "count": 216,
+      "pct_of_true_class": 28.95
+    },
+    {
+      "true_model": "gpt-5.6-terra",
+      "predicted_model": "gpt-5.6-luna",
+      "count": 215,
+      "pct_of_true_class": 26.41
+    },
+    {
+      "true_model": "gemini-3.6-flash",
+      "predicted_model": "gemini-3.8-flash",
+      "count": 172,
+      "pct_of_true_class": 29.3
+    },
+    {
+      "true_model": "gpt-5.6-sol",
+      "predicted_model": "gpt-5.6-terra",
+      "count": 152,
+      "pct_of_true_class": 20.38
+    },
+    {
+      "true_model": "gpt-5.6-luna",
+      "predicted_model": "gpt-5.6-terra",
+      "count": 148,
+      "pct_of_true_class": 16.82
+    },
+    {
+      "true_model": "gemini-3.7-flash",
+      "predicted_model": "gemini-3.8-flash",
+      "count": 145,
+      "pct_of_true_class": 55.56
+    },
+    {
+      "true_model": "gpt-5.6-luna",
+      "predicted_model": "gpt-5.6-sol",
+      "count": 123,
+      "pct_of_true_class": 13.98
+    },
+    {
+      "true_model": "gpt-5.6-terra",
+      "predicted_model": "gpt-5.6-sol",
+      "count": 117,
+      "pct_of_true_class": 14.37
+    },
+    {
+      "true_model": "claude-opus-4-8",
+      "predicted_model": "claude-sonnet-5",
+      "count": 107,
+      "pct_of_true_class": 14.58
+    },
+    {
+      "true_model": "gemini-3.8-flash",
+      "predicted_model": "gemini-3.6-flash",
+      "count": 105,
+      "pct_of_true_class": 14.64
+    }
+  ],
+  "lstm_top_confused_pairs": [
+    {
+      "true_model": "gpt-5.6-luna",
+      "predicted_model": "gpt-6-astra",
+      "count": 332,
+      "pct_of_true_class": 37.73
+    },
+    {
+      "true_model": "gpt-5.6-sol",
+      "predicted_model": "gpt-6-astra",
+      "count": 290,
+      "pct_of_true_class": 38.87
+    },
+    {
+      "true_model": "gpt-5.6-terra",
+      "predicted_model": "gpt-6-astra",
+      "count": 274,
+      "pct_of_true_class": 33.66
+    },
+    {
+      "true_model": "gemini-3.6-flash",
+      "predicted_model": "gemini-3.8-flash",
+      "count": 216,
+      "pct_of_true_class": 36.8
+    },
+    {
+      "true_model": "gpt-5.6-terra",
+      "predicted_model": "gpt-5.6-luna",
+      "count": 201,
+      "pct_of_true_class": 24.69
+    },
+    {
+      "true_model": "gemini-3.8-flash",
+      "predicted_model": "gemini-3.6-flash",
+      "count": 187,
+      "pct_of_true_class": 26.08
+    },
+    {
+      "true_model": "gpt-5.6-sol",
+      "predicted_model": "gpt-5.6-luna",
+      "count": 177,
+      "pct_of_true_class": 23.73
+    },
+    {
+      "true_model": "claude-sonnet-5",
+      "predicted_model": "claude-fable-5",
+      "count": 173,
+      "pct_of_true_class": 22.12
+    },
+    {
+      "true_model": "glm-5.3-flash",
+      "predicted_model": "claude-fable-5",
+      "count": 166,
+      "pct_of_true_class": 26.65
+    },
+    {
+      "true_model": "gemini-3.1-pro-preview",
+      "predicted_model": "gemini-3.6-flash",
+      "count": 147,
+      "pct_of_true_class": 33.95
+    }
+  ],
+  "length_bucket_analysis": [
+    {
+      "length_bucket": "Short (15-69w)",
+      "num_samples": 2920,
+      "nn_accuracy": 0.312,
+      "nn_macro_f1": 0.2723,
+      "lstm_accuracy": 0.2178,
+      "lstm_macro_f1": 0.1851
+    },
+    {
+      "length_bucket": "Medium (70-119w)",
+      "num_samples": 3802,
+      "nn_accuracy": 0.3987,
+      "nn_macro_f1": 0.3417,
+      "lstm_accuracy": 0.2701,
+      "lstm_macro_f1": 0.2257
+    },
+    {
+      "length_bucket": "Long (120-169w)",
+      "num_samples": 2093,
+      "nn_accuracy": 0.4324,
+      "nn_macro_f1": 0.3667,
+      "lstm_accuracy": 0.2895,
+      "lstm_macro_f1": 0.2458
+    },
+    {
+      "length_bucket": "Very Long (170+w)",
+      "num_samples": 2048,
+      "nn_accuracy": 0.4951,
+      "nn_macro_f1": 0.4347,
+      "lstm_accuracy": 0.2803,
+      "lstm_macro_f1": 0.2341
+    }
+  ],
+  "prompt_leakage_experiment": {
+    "Prompt-Grouped Split (Zero Overlap)": {
+      "train_rows": 41121,
+      "test_rows": 10286,
+      "shared_prompts_between_train_test": 0,
+      "test_accuracy": 0.4,
+      "test_macro_f1": 0.3292
+    },
+    "Naive Random Split (Prompt Overlap)": {
+      "train_rows": 41125,
+      "test_rows": 10282,
+      "shared_prompts_between_train_test": 4406,
+      "test_accuracy": 0.3707,
+      "test_macro_f1": 0.3122
+    }
+  },
+  "surface_edit_robustness_experiment": [
+    {
+      "condition": "Original Unedited Text",
+      "num_samples": 1000,
+      "nn_accuracy": 0.421,
+      "nn_macro_f1": 0.3698,
+      "lstm_accuracy": 0.266,
+      "lstm_macro_f1": 0.2158
+    },
+    {
+      "condition": "Light Edits (Dash + Synonym Swaps)",
+      "num_samples": 1000,
+      "nn_accuracy": 0.409,
+      "nn_macro_f1": 0.3562,
+      "lstm_accuracy": 0.23,
+      "lstm_macro_f1": 0.1803
+    },
+    {
+      "condition": "Moderate Edits (+12% Word Drop)",
+      "num_samples": 1000,
+      "nn_accuracy": 0.396,
+      "nn_macro_f1": 0.3407,
+      "lstm_accuracy": 0.212,
+      "lstm_macro_f1": 0.1683
+    }
+  ],
+  "sample_hard_misclassifications": [
+    {
+      "record_id": "rec_000090",
+      "true_model": "claude-fable-5",
+      "true_lab": "anthropic",
+      "nn_predicted": "claude-opus-4-8",
+      "nn_confidence": 0.1986,
+      "lstm_predicted": "kimi-k3",
+      "lstm_confidence": 0.1296,
+      "word_count": 84,
+      "text_snippet": "The hold breathed out dust as the hatches came off, a dry amber cloud rising into the pale dawn. Stevedores, shoulders bent and sleeves rolled, hauled sacks down the gangplank to the weathered pier, their boots thudding "
+    },
+    {
+      "record_id": "rec_000198",
+      "true_model": "claude-fable-5",
+      "true_lab": "anthropic",
+      "nn_predicted": "claude-opus-4-8",
+      "nn_confidence": 0.3741,
+      "lstm_predicted": "claude-opus-4-6",
+      "lstm_confidence": 0.3489,
+      "word_count": 54,
+      "text_snippet": "Imagine you see a shimmer in the desert, judge it to be water, and upon arriving find water there by sheer luck. Ny\u0101ya epistemologists analyzed such cases, arguing your cognition, though true, lacks genuine knowledgehood"
+    },
+    {
+      "record_id": "rec_000225",
+      "true_model": "claude-fable-5",
+      "true_lab": "anthropic",
+      "nn_predicted": "claude-sonnet-5",
+      "nn_confidence": 0.442,
+      "lstm_predicted": "claude-opus-4-6",
+      "lstm_confidence": 0.2909,
+      "word_count": 48,
+      "text_snippet": "Within the upright pipe, a glowing gauze breathes warmth into rising air. Each passing pulse of flow drinks heat in rhythm, swelling and pressing the column into motion. Small tremors feed themselves, gathering into a st"
+    },
+    {
+      "record_id": "rec_000270",
+      "true_model": "claude-fable-5",
+      "true_lab": "anthropic",
+      "nn_predicted": "kimi-k3",
+      "nn_confidence": 0.2042,
+      "lstm_predicted": "claude-opus-5",
+      "lstm_confidence": 0.2979,
+      "word_count": 75,
+      "text_snippet": "The famous marshmallow test seemed to prove that willpower in childhood predicts lifelong success. But later, larger replications\u2014notably a 2018 study by Watts, Duncan, and Quan\u2014told a different story. Once researchers c"
+    },
+    {
+      "record_id": "rec_000290",
+      "true_model": "claude-fable-5",
+      "true_lab": "anthropic",
+      "nn_predicted": "claude-opus-4-6",
+      "nn_confidence": 0.4685,
+      "lstm_predicted": "kimi-k3",
+      "lstm_confidence": 0.2127,
+      "word_count": 217,
+      "text_snippet": "Imagine living on a street where two powerful neighbors are locked in a bitter rivalry, each constantly pressuring you to join their side. If you align with one, the other becomes your enemy; if you stay without any affi"
+    },
+    {
+      "record_id": "rec_000307",
+      "true_model": "claude-fable-5",
+      "true_lab": "anthropic",
+      "nn_predicted": "kimi-k3",
+      "nn_confidence": 0.3282,
+      "lstm_predicted": "gpt-5.6-luna",
+      "lstm_confidence": 0.2172,
+      "word_count": 180,
+      "text_snippet": "Imagine a chessboard hushed beneath lamplight, where rooks long to stand in solitude, no two sharing a row or column, each sovereign of its own cross of silence. Irving Kaplansky and John Riordan, in the mid-twentieth ce"
+    }
+  ]
+}

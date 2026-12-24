@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Raw and processed dataset files (large files, download via Kaggle)
+dataset/raw/*
+dataset/processed/*
+dataset/splits/*
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+!dataset/splits/.gitkeep
+
+# Large trained model binaries
+models/nn/*.keras
+models/nn/*.h5
+models/nn/*.joblib
+models/lstm/*.keras
+models/lstm/*.h5
+models/lstm/*.joblib
+
+# Credentials & OS files
+kaggle.json
+.kaggle/
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
